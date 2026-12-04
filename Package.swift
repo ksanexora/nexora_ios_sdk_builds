@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "NexoraSDK",
-            url: "https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.38/NexoraSDK.xcframework.zip",
-            checksum: "ce16a82942c74c8dba889e8f20fe758d0da797147339c5135c019e78540adc0f"
+            url: "https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.39/NexoraSDK.xcframework.zip",
+            checksum: "2e218dfa132eeb37ee9efd3e9620a75900da7554e1303a5b3e6c70baabf66f7a"
         )
     ]
 )
