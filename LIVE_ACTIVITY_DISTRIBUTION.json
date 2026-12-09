@@ -1,0 +1,24 @@
+{
+  "source_repository": "https://github.com/ksanexora/nexora_ios_sdk",
+  "source_revision": "cd1135b20993dba4bf54406f6b9c9ea1503c20be",
+  "package_version": "0.0.41",
+  "runtime_artifact_version": "0.0.40",
+  "runtime_checksum": "abe634329ea53dbea046f71964e46f31e5531ea17d18bffd4202276111f42e99",
+  "files_sha256": {
+    "Sources/NexoraLiveActivityShared/NexoraActivityAttributes.swift": "424e2454a86f4727626eff6fa8b6db1ed586201b39d18948241fbfa22364a8e1",
+    "Sources/NexoraLiveActivityShared/NexoraActivityImageCache.swift": "190bb694e6ce8c2929fd6bfdc971d6e314ccaf0a979d3f2901054bd66a7c75c8",
+    "Sources/NexoraLiveActivityShared/NexoraSecureFileStore.swift": "5bcdd381a783580c77604330742cb807466b06bcc096b022ce99025cdfb6130a",
+    "Sources/NexoraLiveActivityShared/NexoraActivitySamples.swift": "1bc6a48fa692d14f9d3bddee540d3d05e29d178a2e26a046df7a34984b8aa6d1",
+    "Sources/NexoraLiveActivityShared/NexoraNetworkSecurity.swift": "f92e3eb13445a460dd637b3f3c170f1472e76ae8aad57819725f1e9fb8023f09",
+    "Sources/NexoraLiveActivityShared/NexoraActivityContentState.swift": "6330bb749f93b600b5b64e0803096926a302a5a2d111cf08762a8c606f32beb0",
+    "Sources/NexoraLiveActivityShared/NexoraActivityTemplate.swift": "09f42063cff0997a83a1f0bfde0b5b0be1266cdd6ea64cecceae271fe0359f92",
+    "Sources/NexoraLiveActivityWidgets/NexoraActivityPresentation.swift": "79f6d1cc3aaa6612d10120830c6a52c5e1c683a32431f9f5dfee9e09571048c2",
+    "Sources/NexoraLiveActivityWidgets/NexoraLiveActivityWidget.swift": "3bce96637b8d101c0ad200f1205f0807fe8f654f680527ff4a938a2b500ad035",
+    "Sources/NexoraLiveActivityWidgets/Resources/nexora_match_poster.png": "a3a822c574630fc404efac96e010be4845b04d3f0db2cbb33655e58a7c26eb72",
+    "Sources/NexoraLiveActivityWidgets/Resources/nexora_event_poster.png": "d9ba703df9a03b9daf262c390668a02b7b61438cfb0695dc5d8dc94c2d6325b3",
+    "Sources/NexoraLiveActivityWidgets/Resources/nexora_movie_poster.png": "96e834f5c972e0a3c4bbe2f03e613770f676e611bbc281a6ab35d067350ba964",
+    "scripts/setup-live-activity.rb": "834a27113c0379db4f2eeb3a26b8ddf7d8192f35910fcfd403399e7a3db92bc2",
+    "Integration/NexoraLiveActivityBundle.swift": "541f46ab603a357f3cd4e143d1d4415d32f94d29efba5cf57881b6fdddb60f76",
+    "docs/LIVE_ACTIVITY_CLIENT_INTEGRATION.md": "834d7bfe10864a1e472e2652a7220c238f04b97be11be3f3214e7462745bcd93"
+  }
+}
