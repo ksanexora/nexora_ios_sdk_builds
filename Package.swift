@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "NexoraSDK",
-            url: "https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.44/NexoraSDK.xcframework.zip",
-            checksum: "35276f01a41742988f84632c79f2abbf5d1571eaa6350dc787d5a3eafb43c50e"
+            url: "https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.45/NexoraSDK.xcframework.zip",
+            checksum: "09778c36fcca279796272d2143412dc1d6b6f812713a1b86340285c127bfac3a"
         ),
 
         .target(name: "NexoraLiveActivityShared"),
