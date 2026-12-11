@@ -1,12 +1,16 @@
 # Nexora iOS SDK
 
-Add this repository to Xcode using Swift Package Manager, exact version **0.0.45**.
+Add this repository to Xcode using Swift Package Manager, exact version **0.0.46**.
 
 - Main app: link **NexoraSDK** as before.
 - Widget extension: link **NexoraLiveActivityWidgets**.
 - Keep only the small WidgetBundle entry point in the client app. Templates, ActivityKit schema, Arabic presentation and Dynamic Island rendering are delivered by this SDK package.
 
 [Minimal client setup and optional setup helper](docs/LIVE_ACTIVITY_CLIENT_INTEGRATION.md)
+
+## 0.0.46: Runtime binary update
+
+Updates the precompiled `NexoraSDK.xcframework` binary and checksum for Swift Package Manager and CocoaPods while keeping the SDK-owned Live Activity shared and widget products.
 
 ## 0.0.45: Runtime binary update
 
