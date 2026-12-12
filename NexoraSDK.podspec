@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = 'NexoraSDK'
-  s.version      = '0.0.47'
+  s.version      = '0.0.48'
   s.summary      = 'Nexora iOS SDK'
   s.description  = 'Nexora iOS SDK distributed as a precompiled XCFramework.'
 
@@ -20,7 +20,7 @@ Pod::Spec.new do |s|
 
   # The XCFramework
   s.source = {
-    :http => 'https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.47/NexoraSDK.xcframework.zip'
+    :http => 'https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.48/NexoraSDK.xcframework.zip'
   }
 
   # Path inside the ZIP
