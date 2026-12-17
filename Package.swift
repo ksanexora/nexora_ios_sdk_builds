@@ -1,7 +1,7 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-// 0.0.49 updates the NexoraSDK runtime binary while preserving SDK-owned widget products.
+// 0.0.50 updates the NexoraSDK runtime binary while preserving SDK-owned widget products.
 let package = Package(
     name: "NexoraSDK",
     platforms: [.iOS(.v15)],
@@ -12,8 +12,8 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "NexoraSDK",
-            url: "https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.49/NexoraSDK.xcframework.zip",
-            checksum: "616fecbc4ae9895ca7eeb2c3d4b093e3515a0c9601850d64ea1d521b5ced6a94"),
+            url: "https://github.com/ksanexora/nexora_ios_sdk_builds/releases/download/0.0.50/NexoraSDK.xcframework.zip",
+            checksum: "d5f34e8ee599e7108e77a9f0a9d4903a888d32d9fa99b86a4054804a4fd5c536"),
         .target(name: "NexoraLiveActivityShared"),
         .target(name: "NexoraLiveActivityWidgets", dependencies: ["NexoraLiveActivityShared"],
                 resources: [.process("Resources")])
