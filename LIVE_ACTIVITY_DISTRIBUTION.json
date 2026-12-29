@@ -1,8 +1,8 @@
 {
   "source_repository": "https://github.com/ksanexora/nexora_ios_sdk",
   "source_revision": "cd1135b20993dba4bf54406f6b9c9ea1503c20be",
-  "package_version": "0.0.53",
-  "runtime_artifact_version": "0.0.53",
+  "package_version": "0.0.54",
+  "runtime_artifact_version": "0.0.54",
   "runtime_checksum": "acbf02180db78ec357f6fe0e64eb7ac9b561af5eb5742397d464598a3acf5b25",
   "files_sha256": {
     "Sources/NexoraLiveActivityShared/NexoraActivityAttributes.swift": "424e2454a86f4727626eff6fa8b6db1ed586201b39d18948241fbfa22364a8e1",
